@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجاتي - esey shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="img/logo.jpg" alt="esey shop">
+                    </a>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                    <a href="my-products.html" class="nav-link active">منتجاتي</a>
+                    <span class="user-name" id="userName"></span>
+                </nav>
+                <div class="header-actions">
+                    <button class="btn btn-secondary" onclick="logoutUser()">
+                        <i class="fas fa-sign-out-alt"></i> تسجيل الخروج
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" style="padding: 4rem 1rem; min-height: calc(100vh - 200px);">
+        <div class="section-header">
+            <h1 class="section-title">منتجاتي</h1>
+            <button class="btn btn-primary" onclick="showAddMyProductForm()">
+                <i class="fas fa-plus"></i> إضافة منتج
+            </button>
+        </div>
+
+        <div class="products-grid" id="myProductsGrid"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="/images/chatgpt-20image-2010-20-d9-8a-d9-86-d8-a7-d9-8a-d8-b1-202026-d8-8c-2008-22-19-20-d9-85.png" alt="esey shop">
+                    <p>متجرك الأفضل للمنتجات اليومية</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 esey shop. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="my-products.js"></script>
+</body>
+</html>
